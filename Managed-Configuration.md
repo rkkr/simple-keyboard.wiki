@@ -4,7 +4,7 @@ Simple Keyboard supports managed configurations: https://developer.android.com/w
 
 Configurable settings: https://github.com/rkkr/simple-keyboard/blob/master/app/src/main/res/xml/app_restrictions.xml
 
-## Layout configuration:
+## Layouts configuration:
 
 `pref_enabled_subtypes` format: `{locale}:{layout};{locale}:{layout};...`. Example: `en_US:qwerty;en_US:qwertz;de:qwertz`.
 
